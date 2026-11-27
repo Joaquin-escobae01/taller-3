@@ -15,6 +15,6 @@ Sistema correspoonde a el paquete donde se encuentran las clases padre, hija, y 
 y el paquete Main, que constiene la clase App o Main la cual es donde se cordinan las clases e interfaces.
 
 ###Instruciones de ejecucion:
-x
+
  
  
