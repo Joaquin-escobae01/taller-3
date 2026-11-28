@@ -16,5 +16,10 @@ y el paquete Main, que constiene la clase App o Main la cual es donde se cordina
 
 ## Instruciones de ejecucion:
 
+
+## Diagrama de clases
+
+![Diagrama de clases](images/diagrama-clases.png)
+
  
  
