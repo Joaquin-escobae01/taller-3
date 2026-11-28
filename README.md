@@ -19,7 +19,7 @@ y el paquete Main, que constiene la clase App o Main la cual es donde se cordina
 
 ## Diagrama de clases
 
-![Diagrama de clases](images/diagrama-clases.png)
+![Diagrama de clases](images/diagrama_clases_taller3.png)
 
  
  
